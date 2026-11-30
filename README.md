@@ -19,4 +19,4 @@ SQL · Advanced Excel · Power BI · Tableau · Python · DAX · Power Query · 
 - Data validation and business requirement analysis
 - Dashboarding and recurring report automation
 - Clear communication of metrics and findings
-- Reporting automation that saved approximately four hours per day
+- Automated recurring reporting at Genpact, saving approximately four hours per day
