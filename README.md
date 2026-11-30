@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm M. Guru Sumiran
 
-<!--
-**gurusumiran25/gurusumiran25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analyst | Data Analytics & BI**
 
-Here are some ideas to get you started:
+I turn business and operational data into clear reporting, dashboards, and actionable insights. My experience includes healthcare analytics, data validation, KPI reporting, and reporting automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+SQL · Advanced Excel · Power BI · Tableau · Python · DAX · Power Query · Requirements documentation · Stakeholder collaboration
+
+## Featured projects
+
+- [India Budget FY 2025–26](https://github.com/gurusumiran25/Where-the-Money-Goes-India-Budget-FY-2025-26) — Interactive Tableau dashboard exploring receipts, expenditure, schemes, and state allocations.
+- [Sales Performance Dashboard](https://github.com/gurusumiran25/Sales-Performance-Dashboard) — Power BI report for sales, profit, orders, and regional performance.
+- [Machine Health Dashboard](https://github.com/gurusumiran25/Unhealthy-Machines-Dashboard.) — Tableau dashboard for exploring machine breakdown patterns.
+
+## What I bring
+
+- Data validation and business requirement analysis
+- Dashboarding and recurring report automation
+- Clear communication of metrics and findings
+- Reporting automation that saved approximately four hours per day
